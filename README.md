@@ -1,2 +1,2 @@
-# verbumdomini
-Static Wordpress Verbum Domini
+# divinoafflatu
+Static Wordpress Divino Afflatu
